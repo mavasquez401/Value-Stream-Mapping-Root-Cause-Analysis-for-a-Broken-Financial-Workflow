@@ -1,0 +1,21 @@
+@if (data$ | async; as data) {
+  <mat-card>
+    <mat-card-title>{{ data.meta.title }}</mat-card-title>
+    <mat-card-content>
+      @for (phase of data.roadmap; track phase.phase) {
+        <mat-card style="margin-top: 12px;">
+          <mat-card-title style="font-size: 14px;">{{ phase.phase }}</mat-card-title>
+          <mat-card-content>
+            <ul>
+              @for (b of phase.bullets; track b) {
+                <li>{{ b }}</li>
+              }
+            </ul>
+          </mat-card-content>
+        </mat-card>
+      }
+    </mat-card-content>
+  </mat-card>
+} @else {
+  <p>Loading technology recommendations...</p>
+}

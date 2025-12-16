@@ -1,0 +1,177 @@
+{
+  "meta": {
+    "title": "Current State",
+    "sourceDocs": [
+      "docs/02_current-state-process-map.md",
+      "docs/03_current-state-vsm.md"
+    ]
+  },
+  "headline": [
+    {
+      "key": "leadTime",
+      "label": "Total Lead Time",
+      "value": "~5.5 hours"
+    },
+    {
+      "key": "touchTime",
+      "label": "Total Touch Time",
+      "value": "~46 minutes"
+    },
+    {
+      "key": "efficiency",
+      "label": "Process Cycle Efficiency",
+      "value": "14%"
+    },
+    {
+      "key": "mismatchRate",
+      "label": "Mismatch Rate",
+      "value": "2.5 per 1k accounts/day"
+    }
+  ],
+  "vsmTable": [
+    {
+      "Process Step": "**Upstream Data Available**",
+      "Lead Time (LT)": "-",
+      "Touch Time (TT)": "-",
+      "Queue/Wait Time": "-",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "External Systems"
+    },
+    {
+      "Process Step": "**Queue: File Arrival**",
+      "Lead Time (LT)": "15 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "15 min",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "-"
+    },
+    {
+      "Process Step": "**File Ingestion ETL**",
+      "Lead Time (LT)": "15 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "13 min",
+      "FPY": "92%",
+      "Rework %": "8%",
+      "Owner": "Data Engineering"
+    },
+    {
+      "Process Step": "**Queue: Validation**",
+      "Lead Time (LT)": "3 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "3 min",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "-"
+    },
+    {
+      "Process Step": "**File Validation**",
+      "Lead Time (LT)": "3 min",
+      "Touch Time (TT)": "1 min",
+      "Queue/Wait Time": "2 min",
+      "FPY": "85%",
+      "Rework %": "15%",
+      "Owner": "Data Engineering"
+    },
+    {
+      "Process Step": "**Queue: Transformation**",
+      "Lead Time (LT)": "45 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "37 min",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "-"
+    },
+    {
+      "Process Step": "**Transform & Enrich**",
+      "Lead Time (LT)": "45 min",
+      "Touch Time (TT)": "8 min",
+      "Queue/Wait Time": "37 min",
+      "FPY": "78%",
+      "Rework %": "22%",
+      "Owner": "Data Engineering"
+    },
+    {
+      "Process Step": "**Queue: Reconciliation**",
+      "Lead Time (LT)": "4 hours",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "3.5 hours",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "-"
+    },
+    {
+      "Process Step": "**Manual Reconciliation**",
+      "Lead Time (LT)": "4 hours",
+      "Touch Time (TT)": "30 min",
+      "Queue/Wait Time": "3.5 hours",
+      "FPY": "65%",
+      "Rework %": "35%",
+      "Owner": "Operations"
+    },
+    {
+      "Process Step": "**Queue: Publish**",
+      "Lead Time (LT)": "5 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "3 min",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "-"
+    },
+    {
+      "Process Step": "**Publish to Data Lake**",
+      "Lead Time (LT)": "5 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "3 min",
+      "FPY": "99%",
+      "Rework %": "1%",
+      "Owner": "Data Engineering"
+    },
+    {
+      "Process Step": "**Queue: Cache Refresh**",
+      "Lead Time (LT)": "10 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "7 min",
+      "FPY": "-",
+      "Rework %": "-",
+      "Owner": "-"
+    },
+    {
+      "Process Step": "**Portal Cache Refresh**",
+      "Lead Time (LT)": "10 min",
+      "Touch Time (TT)": "3 min",
+      "Queue/Wait Time": "7 min",
+      "FPY": "88%",
+      "Rework %": "12%",
+      "Owner": "Portal Infrastructure"
+    },
+    {
+      "Process Step": "**API Request**",
+      "Lead Time (LT)": "200ms",
+      "Touch Time (TT)": "50ms",
+      "Queue/Wait Time": "150ms",
+      "FPY": "95%",
+      "Rework %": "5%",
+      "Owner": "Portal Infrastructure"
+    },
+    {
+      "Process Step": "**Portal UI Display**",
+      "Lead Time (LT)": "50ms",
+      "Touch Time (TT)": "10ms",
+      "Queue/Wait Time": "40ms",
+      "FPY": "99%",
+      "Rework %": "1%",
+      "Owner": "Portal Infrastructure"
+    },
+    {
+      "Process Step": "**TOTAL (Value-Adding Path)**",
+      "Lead Time (LT)": "**~5.5 hours**",
+      "Touch Time (TT)": "**~46 minutes**",
+      "Queue/Wait Time": "**~4.75 hours**",
+      "FPY": "**65%**",
+      "Rework %": "**35%**",
+      "Owner": "-"
+    }
+  ]
+}

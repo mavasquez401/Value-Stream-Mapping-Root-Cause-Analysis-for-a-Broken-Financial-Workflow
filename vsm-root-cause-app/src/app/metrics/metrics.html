@@ -1,0 +1,31 @@
+@if (data$ | async; as data) {
+  <mat-card>
+    <mat-card-title>{{ data.meta.title }}</mat-card-title>
+    <mat-card-subtitle>Success Criteria Summary</mat-card-subtitle>
+    <mat-card-content>
+      <!-- Simple table rendering (front-end basics). -->
+      <table class="mat-mdc-table" style="width: 100%; border-collapse: collapse;">
+        <thead>
+          <tr>
+            <th style="text-align: left; padding: 8px;">Metric</th>
+            <th style="text-align: left; padding: 8px;">Current</th>
+            <th style="text-align: left; padding: 8px;">Target</th>
+            <th style="text-align: left; padding: 8px;">Improvement</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (row of data.successCriteriaSummary; track row['Metric'] ?? row['Metric ']) {
+            <tr>
+              <td style="padding: 8px;">{{ row['Metric'] ?? row['Metric '] }}</td>
+              <td style="padding: 8px;">{{ row['Current State'] }}</td>
+              <td style="padding: 8px;">{{ row['Target State'] }}</td>
+              <td style="padding: 8px;">{{ row['Improvement'] }}</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </mat-card-content>
+  </mat-card>
+} @else {
+  <p>Loading metrics...</p>
+}

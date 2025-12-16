@@ -1,8 +1,8 @@
-# Advisor Portal Data Mismatches: Value Stream Analysis
+# Value Stream Mapping & Root Cause Analysis for a Broken Financial Workflow
 
 ## Project Overview
 
-This project presents a comprehensive value stream analysis of advisor portal data mismatches at a mid-size wealth management firm. Through data-driven root cause analysis, we identify the root causes of data quality issues and propose technology-backed solutions with measurable success metrics.
+This project presents a comprehensive value stream analysis of a **broken financial services workflow** (currently: **Advisor Portal Data Mismatches**) using data-driven root cause analysis and technology-backed solutions with measurable success metrics.
 
 ## Deliverables
 
@@ -110,6 +110,20 @@ This project presents a comprehensive value stream analysis of advisor portal da
 │   ├── 08_success-metrics-and-slo.md  # Success metrics and SLOs
 │   └── deck/
 │       └── advisor-portal-mismatch-deck.md # Slide deck
+├── vsm-root-cause-app/                # Angular app (interactive visualization)
+```
+
+## Interactive App (Angular)
+
+The Angular app lives in `vsm-root-cause-app/` and renders the analysis as an interactive dashboard.
+
+### Run locally
+
+```bash
+cd "vsm-root-cause-app"
+npm install
+node scripts/extract-data.mjs
+npm run start
 ```
 
 ## Success Metrics Summary

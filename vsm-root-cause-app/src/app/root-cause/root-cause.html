@@ -1,0 +1,49 @@
+@if (data$ | async; as data) {
+  <mat-card>
+    <mat-card-title>{{ data.meta.title }}</mat-card-title>
+    <mat-card-content>
+      <p>
+        This section is data-backed: mismatch distribution + Pareto (top drivers).
+      </p>
+    </mat-card-content>
+  </mat-card>
+
+  <div style="height: 12px;"></div>
+
+  <app-pareto [pareto]="data.pareto"></app-pareto>
+
+  <div style="height: 12px;"></div>
+
+  <mat-card>
+    <mat-card-title>Mismatch Distribution</mat-card-title>
+    <mat-card-subtitle>Counts and percentages by mismatch type</mat-card-subtitle>
+    <mat-card-content>
+      @if (data.mismatchDistribution?.length) {
+        <div style="overflow: auto;">
+          <table class="mat-mdc-table" style="width: 100%; border-collapse: collapse; min-width: 700px;">
+            <thead>
+              <tr>
+                @for (k of tableKeys(data.mismatchDistribution); track k) {
+                  <th style="text-align: left; padding: 8px;">{{ k }}</th>
+                }
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of data.mismatchDistribution; track row['Mismatch Type'] ?? row['Mismatch Type ']) {
+                <tr>
+                  @for (k of rowKeys(row); track k) {
+                    <td style="padding: 8px; vertical-align: top;">{{ row[k] }}</td>
+                  }
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      } @else {
+        <p>No mismatch distribution table found in extracted data yet.</p>
+      }
+    </mat-card-content>
+  </mat-card>
+} @else {
+  <p>Loading RCA...</p>
+}

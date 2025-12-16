@@ -1,0 +1,45 @@
+{
+  "meta": {
+    "title": "Technology Recommendations",
+    "sourceDocs": [
+      "docs/07_tech-recommendations.md"
+    ]
+  },
+  "roadmap": [
+    {
+      "phase": "Phase 1 (Months 1-3): Foundation",
+      "bullets": [
+        "Data contracts & schema registry",
+        "Automated reconciliation",
+        "Reference data pre-load",
+        "Data quality rules engine",
+        "Reconciliation FPY: 65% → 90%",
+        "Transformation FPY: 78% → 95%",
+        "Operations FTE: 40 hours/week → 10 hours/week"
+      ]
+    },
+    {
+      "phase": "Phase 2 (Months 4-6): Real-Time & Optimization",
+      "bullets": [
+        "Real-time streaming (CDC/eventing) for high-value accounts",
+        "Priority queues for ETL",
+        "Identity resolution service",
+        "Data lineage & observability",
+        "High-value account lead time: 5.5 hours → 15 minutes",
+        "Mismatch rate: 2.5 → 1.5 per 1k accounts/day",
+        "MTTD: 4 hours → 1 hour"
+      ]
+    },
+    {
+      "phase": "Phase 3 (Months 7-12): Automation & Scale",
+      "bullets": [
+        "Automated remediation",
+        "Entitlement service optimization",
+        "Intelligent cache management",
+        "MTTR: 12 hours → 2-4 hours",
+        "Mismatch rate: 1.5 → 0.75 per 1k accounts/day",
+        "Manual tickets: 15-20/day → 3-5/day"
+      ]
+    }
+  ]
+}

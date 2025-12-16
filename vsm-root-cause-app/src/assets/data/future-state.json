@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "Future State",
+    "sourceDocs": [
+      "docs/05_future-state-process-map.md",
+      "docs/06_future-state-vsm.md"
+    ]
+  },
+  "headline": [
+    {
+      "key": "leadTimeHighValue",
+      "label": "Lead Time (High-Value)",
+      "value": "~15 minutes"
+    },
+    {
+      "key": "leadTimeStandard",
+      "label": "Lead Time (Standard)",
+      "value": "~45 minutes"
+    },
+    {
+      "key": "fpyReconciliation",
+      "label": "FPY at Reconciliation",
+      "value": "90%"
+    },
+    {
+      "key": "mismatchRate",
+      "label": "Mismatch Rate",
+      "value": "0.75 per 1k accounts/day"
+    }
+  ],
+  "vsmHighValueTable": [
+    {
+      "Process Step": "**Upstream Data Available**",
+      "Lead Time (LT)": "-",
+      "Touch Time (TT)": "-",
+      "Queue/Wait Time": "-",
+      "FPY": "-",
+      "Improvement vs Current": "-"
+    },
+    {
+      "Process Step": "**Data Contracts Validation**",
+      "Lead Time (LT)": "30 sec",
+      "Touch Time (TT)": "5 sec",
+      "Queue/Wait Time": "25 sec",
+      "FPY": "98%",
+      "Improvement vs Current": "New step"
+    },
+    {
+      "Process Step": "**DQ Rules Engine**",
+      "Lead Time (LT)": "1 min",
+      "Touch Time (TT)": "10 sec",
+      "Queue/Wait Time": "50 sec",
+      "FPY": "95%",
+      "Improvement vs Current": "New step"
+    },
+    {
+      "Process Step": "**CDC/Eventing**",
+      "Lead Time (LT)": "30 sec",
+      "Touch Time (TT)": "5 sec",
+      "Queue/Wait Time": "25 sec",
+      "FPY": "99%",
+      "Improvement vs Current": "New step"
+    },
+    {
+      "Process Step": "**Queue: Ingestion**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 15 min"
+    },
+    {
+      "Process Step": "**Smart Ingestion**",
+      "Lead Time (LT)": "1 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "95%",
+      "Improvement vs Current": "Improved from 92%"
+    },
+    {
+      "Process Step": "**Queue: Transformation**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 37 min"
+    },
+    {
+      "Process Step": "**Transform & Enrich**",
+      "Lead Time (LT)": "2 min",
+      "Touch Time (TT)": "5 min",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "95%",
+      "Improvement vs Current": "Improved from 78%"
+    },
+    {
+      "Process Step": "**Queue: Reconciliation**",
+      "Lead Time (LT)": "3 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "3 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 3.5 hours"
+    },
+    {
+      "Process Step": "**Automated Reconciliation**",
+      "Lead Time (LT)": "5 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "3 min",
+      "FPY": "90%",
+      "Improvement vs Current": "Improved from 65%"
+    },
+    {
+      "Process Step": "**Queue: Publish**",
+      "Lead Time (LT)": "1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 3 min"
+    },
+    {
+      "Process Step": "**Publish to Data Lake**",
+      "Lead Time (LT)": "2 min",
+      "Touch Time (TT)": "1 min",
+      "Queue/Wait Time": "1 min",
+      "FPY": "99%",
+      "Improvement vs Current": "Same"
+    },
+    {
+      "Process Step": "**Queue: Cache Refresh**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 7 min"
+    },
+    {
+      "Process Step": "**Event-Driven Cache Refresh**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "98%",
+      "Improvement vs Current": "Improved from 88%"
+    },
+    {
+      "Process Step": "**API Request**",
+      "Lead Time (LT)": "100ms",
+      "Touch Time (TT)": "30ms",
+      "Queue/Wait Time": "70ms",
+      "FPY": "98%",
+      "Improvement vs Current": "Improved from 95%"
+    },
+    {
+      "Process Step": "**Portal UI Display**",
+      "Lead Time (LT)": "50ms",
+      "Touch Time (TT)": "10ms",
+      "Queue/Wait Time": "40ms",
+      "FPY": "99%",
+      "Improvement vs Current": "Same"
+    },
+    {
+      "Process Step": "**TOTAL**",
+      "Lead Time (LT)": "**~15 minutes**",
+      "Touch Time (TT)": "**~20 minutes**",
+      "Queue/Wait Time": "**~5 minutes**",
+      "FPY": "**90%**",
+      "Improvement vs Current": "**LT: -5.25 hours, FPY: +25%**"
+    }
+  ],
+  "vsmStandardTable": [
+    {
+      "Process Step": "**Upstream Data Available**",
+      "Lead Time (LT)": "-",
+      "Touch Time (TT)": "-",
+      "Queue/Wait Time": "-",
+      "FPY": "-",
+      "Improvement vs Current": "-"
+    },
+    {
+      "Process Step": "**Data Contracts Validation**",
+      "Lead Time (LT)": "30 sec",
+      "Touch Time (TT)": "5 sec",
+      "Queue/Wait Time": "25 sec",
+      "FPY": "98%",
+      "Improvement vs Current": "New step"
+    },
+    {
+      "Process Step": "**DQ Rules Engine**",
+      "Lead Time (LT)": "1 min",
+      "Touch Time (TT)": "10 sec",
+      "Queue/Wait Time": "50 sec",
+      "FPY": "95%",
+      "Improvement vs Current": "New step"
+    },
+    {
+      "Process Step": "**CDC/Eventing**",
+      "Lead Time (LT)": "30 sec",
+      "Touch Time (TT)": "5 sec",
+      "Queue/Wait Time": "25 sec",
+      "FPY": "99%",
+      "Improvement vs Current": "New step"
+    },
+    {
+      "Process Step": "**Queue: Ingestion**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 15 min"
+    },
+    {
+      "Process Step": "**Smart Ingestion**",
+      "Lead Time (LT)": "1 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "95%",
+      "Improvement vs Current": "Improved from 92%"
+    },
+    {
+      "Process Step": "**Queue: Transformation**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 37 min"
+    },
+    {
+      "Process Step": "**Transform & Enrich**",
+      "Lead Time (LT)": "2 min",
+      "Touch Time (TT)": "5 min",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "95%",
+      "Improvement vs Current": "Improved from 78%"
+    },
+    {
+      "Process Step": "**Queue: Reconciliation**",
+      "Lead Time (LT)": "3 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "3 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 3.5 hours"
+    },
+    {
+      "Process Step": "**Automated Reconciliation**",
+      "Lead Time (LT)": "5 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "3 min",
+      "FPY": "90%",
+      "Improvement vs Current": "Improved from 65%"
+    },
+    {
+      "Process Step": "**Queue: Publish**",
+      "Lead Time (LT)": "1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 3 min"
+    },
+    {
+      "Process Step": "**Publish to Data Lake**",
+      "Lead Time (LT)": "2 min",
+      "Touch Time (TT)": "1 min",
+      "Queue/Wait Time": "1 min",
+      "FPY": "99%",
+      "Improvement vs Current": "Same"
+    },
+    {
+      "Process Step": "**Queue: Cache Refresh**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "0",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "-",
+      "Improvement vs Current": "Reduced from 7 min"
+    },
+    {
+      "Process Step": "**Event-Driven Cache Refresh**",
+      "Lead Time (LT)": "< 1 min",
+      "Touch Time (TT)": "2 min",
+      "Queue/Wait Time": "< 1 min",
+      "FPY": "98%",
+      "Improvement vs Current": "Improved from 88%"
+    },
+    {
+      "Process Step": "**API Request**",
+      "Lead Time (LT)": "100ms",
+      "Touch Time (TT)": "30ms",
+      "Queue/Wait Time": "70ms",
+      "FPY": "98%",
+      "Improvement vs Current": "Improved from 95%"
+    },
+    {
+      "Process Step": "**Portal UI Display**",
+      "Lead Time (LT)": "50ms",
+      "Touch Time (TT)": "10ms",
+      "Queue/Wait Time": "40ms",
+      "FPY": "99%",
+      "Improvement vs Current": "Same"
+    },
+    {
+      "Process Step": "**TOTAL**",
+      "Lead Time (LT)": "**~15 minutes**",
+      "Touch Time (TT)": "**~20 minutes**",
+      "Queue/Wait Time": "**~5 minutes**",
+      "FPY": "**90%**",
+      "Improvement vs Current": "**LT: -5.25 hours, FPY: +25%**"
+    }
+  ]
+}

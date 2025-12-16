@@ -1,0 +1,24 @@
+<!--
+  App layout:
+  - Simple Material toolbar + sidenav navigation (front-end basics).
+  - Routed content displays the dashboards/pages.
+-->
+<mat-sidenav-container style="height: 100vh;">
+  <mat-sidenav mode="side" opened>
+    <app-navigation></app-navigation>
+  </mat-sidenav>
+
+  <mat-sidenav-content>
+    <mat-toolbar color="primary">
+      <span>Value Stream Mapping & Root Cause Analysis</span>
+      <span style="flex: 1 1 auto;"></span>
+      <button mat-button (click)="window.print()">
+        Print / Save PDF
+      </button>
+    </mat-toolbar>
+
+    <div style="padding: 16px;">
+      <router-outlet></router-outlet>
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

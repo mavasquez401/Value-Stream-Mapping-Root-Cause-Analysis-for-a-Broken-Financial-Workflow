@@ -1,0 +1,80 @@
+@if (data$ | async; as data) {
+  <mat-card>
+    <mat-card-title>{{ data.meta.title }}</mat-card-title>
+    <mat-card-subtitle>Headline metrics</mat-card-subtitle>
+    <mat-card-content>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px;">
+        @for (m of data.headline; track m.key) {
+          <mat-card>
+            <mat-card-title style="font-size: 14px;">{{ m.label }}</mat-card-title>
+            <mat-card-content style="font-size: 18px; font-weight: 600;">
+              {{ m.value }}
+            </mat-card-content>
+          </mat-card>
+        }
+      </div>
+    </mat-card-content>
+  </mat-card>
+
+  <div style="height: 12px;"></div>
+
+  <mat-card>
+    <mat-card-title>Value Stream (Future)</mat-card-title>
+    <mat-card-subtitle>High-value path + standard path</mat-card-subtitle>
+    <mat-card-content>
+      <h3 style="margin: 12px 0 6px;">High-Value Accounts</h3>
+      @if (data.vsmHighValueTable?.length) {
+        <div style="overflow: auto;">
+          <table class="mat-mdc-table" style="width: 100%; border-collapse: collapse; min-width: 900px;">
+            <thead>
+              <tr>
+                @for (k of tableKeys(data.vsmHighValueTable); track k) {
+                  <th style="text-align: left; padding: 8px;">{{ k }}</th>
+                }
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of data.vsmHighValueTable; track row['Process Step'] ?? row['Process Step ']) {
+                <tr>
+                  @for (k of rowKeys(row); track k) {
+                    <td style="padding: 8px; vertical-align: top;">{{ row[k] }}</td>
+                  }
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      } @else {
+        <p>No high-value VSM table found in extracted data yet.</p>
+      }
+
+      <h3 style="margin: 16px 0 6px;">Standard Accounts</h3>
+      @if (data.vsmStandardTable?.length) {
+        <div style="overflow: auto;">
+          <table class="mat-mdc-table" style="width: 100%; border-collapse: collapse; min-width: 900px;">
+            <thead>
+              <tr>
+                @for (k of tableKeys(data.vsmStandardTable); track k) {
+                  <th style="text-align: left; padding: 8px;">{{ k }}</th>
+                }
+              </tr>
+            </thead>
+            <tbody>
+              @for (row of data.vsmStandardTable; track row['Process Step'] ?? row['Process Step ']) {
+                <tr>
+                  @for (k of rowKeys(row); track k) {
+                    <td style="padding: 8px; vertical-align: top;">{{ row[k] }}</td>
+                  }
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      } @else {
+        <p>No standard VSM table found in extracted data yet.</p>
+      }
+    </mat-card-content>
+  </mat-card>
+} @else {
+  <p>Loading future state...</p>
+}

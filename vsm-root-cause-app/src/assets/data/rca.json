@@ -1,0 +1,97 @@
+{
+  "meta": {
+    "title": "Root Cause Analysis",
+    "sourceDocs": [
+      "docs/04_data-and-rca.md"
+    ]
+  },
+  "mismatchDistribution": [
+    {
+      "Mismatch Type": "**Freshness**",
+      "Count": "1,500",
+      "Percentage": "40%",
+      "Avg per 1,000 Accounts/Day": "1.0"
+    },
+    {
+      "Mismatch Type": "**Value Discrepancy**",
+      "Count": "938",
+      "Percentage": "25%",
+      "Avg per 1,000 Accounts/Day": "0.625"
+    },
+    {
+      "Mismatch Type": "**Completeness**",
+      "Count": "750",
+      "Percentage": "20%",
+      "Avg per 1,000 Accounts/Day": "0.5"
+    },
+    {
+      "Mismatch Type": "**Identity**",
+      "Count": "375",
+      "Percentage": "10%",
+      "Avg per 1,000 Accounts/Day": "0.25"
+    },
+    {
+      "Mismatch Type": "**Entitlement**",
+      "Count": "187",
+      "Percentage": "5%",
+      "Avg per 1,000 Accounts/Day": "0.125"
+    },
+    {
+      "Mismatch Type": "**TOTAL**",
+      "Count": "**3,750**",
+      "Percentage": "**100%**",
+      "Avg per 1,000 Accounts/Day": "**2.5**"
+    }
+  ],
+  "pareto": [
+    {
+      "Rank": "1",
+      "Root Cause": "**Reconciliation bottleneck delays cache refresh**",
+      "Mismatch Count": "1,200",
+      "Cumulative %": "32%",
+      "Evidence Source": "Reconciliation reports, cache refresh logs"
+    },
+    {
+      "Rank": "2",
+      "Root Cause": "**Transformation queue delays cause stale data**",
+      "Mismatch Count": "900",
+      "Cumulative %": "56%",
+      "Evidence Source": "ETL job logs, transformation queue metrics"
+    },
+    {
+      "Rank": "3",
+      "Root Cause": "**Missing reference data in transformations**",
+      "Mismatch Count": "600",
+      "Cumulative %": "72%",
+      "Evidence Source": "Transformation error logs, reference data logs"
+    },
+    {
+      "Rank": "4",
+      "Root Cause": "**Identity mapping failures (custodian → internal)**",
+      "Mismatch Count": "375",
+      "Cumulative %": "82%",
+      "Evidence Source": "Transformation logs, ticket analysis"
+    },
+    {
+      "Rank": "5",
+      "Root Cause": "**Entitlement service timeouts**",
+      "Mismatch Count": "300",
+      "Cumulative %": "90%",
+      "Evidence Source": "Portal API logs, entitlement service logs"
+    },
+    {
+      "Rank": "6",
+      "Root Cause": "**Currency conversion errors**",
+      "Mismatch Count": "225",
+      "Cumulative %": "96%",
+      "Evidence Source": "Transformation logs, reconciliation reports"
+    },
+    {
+      "Rank": "7",
+      "Root Cause": "**Cache refresh job failures**",
+      "Mismatch Count": "150",
+      "Cumulative %": "100%",
+      "Evidence Source": "Cache refresh logs, portal access logs"
+    }
+  ]
+}

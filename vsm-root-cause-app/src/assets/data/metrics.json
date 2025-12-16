@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "title": "Success Metrics & SLOs",
+    "sourceDocs": [
+      "docs/08_success-metrics-and-slo.md"
+    ]
+  },
+  "successCriteriaSummary": [
+    {
+      "Metric": "**Portal Data Freshness (P95)**",
+      "Current State": "> 4 hours",
+      "Target State": "< 15 min (high-value), < 1 hour (standard)",
+      "Improvement": "93-96% reduction"
+    },
+    {
+      "Metric": "**Mismatch Rate**",
+      "Current State": "2.5 per 1k accounts/day",
+      "Target State": "0.75 per 1k accounts/day",
+      "Improvement": "70% reduction"
+    },
+    {
+      "Metric": "**Data Completeness**",
+      "Current State": "~95%",
+      "Target State": "> 99%",
+      "Improvement": "+4 percentage points"
+    },
+    {
+      "Metric": "**Data Accuracy**",
+      "Current State": "~97.5%",
+      "Target State": "> 99.5%",
+      "Improvement": "+2 percentage points"
+    },
+    {
+      "Metric": "**FPY at Reconciliation**",
+      "Current State": "65%",
+      "Target State": "90%",
+      "Improvement": "+25 percentage points"
+    },
+    {
+      "Metric": "**Process Lead Time (P95)**",
+      "Current State": "~5.5 hours",
+      "Target State": "< 15 min (high-value), < 45 min (standard)",
+      "Improvement": "95-97% reduction"
+    },
+    {
+      "Metric": "**Process Cycle Efficiency**",
+      "Current State": "14%",
+      "Target State": "> 50%",
+      "Improvement": "+36 percentage points"
+    },
+    {
+      "Metric": "**MTTD**",
+      "Current State": "4 hours",
+      "Target State": "< 1 hour",
+      "Improvement": "75% reduction"
+    },
+    {
+      "Metric": "**MTTR**",
+      "Current State": "12 hours",
+      "Target State": "< 6 hours",
+      "Improvement": "50% reduction"
+    },
+    {
+      "Metric": "**Manual Tickets**",
+      "Current State": "15-20/day",
+      "Target State": "< 5/day",
+      "Improvement": "75% reduction"
+    },
+    {
+      "Metric": "**Operations FTE**",
+      "Current State": "40 hours/week",
+      "Target State": "< 4 hours/week",
+      "Improvement": "90% reduction"
+    },
+    {
+      "Metric": "**Advisor Escalations**",
+      "Current State": "15-20/day",
+      "Target State": "< 3/day",
+      "Improvement": "85% reduction"
+    },
+    {
+      "Metric": "**Position SLA Compliance**",
+      "Current State": "60%",
+      "Target State": "> 95%",
+      "Improvement": "+35 percentage points"
+    },
+    {
+      "Metric": "**Balance SLA Compliance**",
+      "Current State": "70%",
+      "Target State": "> 95%",
+      "Improvement": "+25 percentage points"
+    }
+  ]
+}
